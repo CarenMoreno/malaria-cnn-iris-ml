@@ -1,5 +1,3 @@
-# malaria-cnn-iris-ml
-Clasificación con scikit-learn (iris: SVM, Random Forest y Naive Bayes) y CNN en Keras para detectar malaria en imágenes de células sanguíneas. Cuaderno de Google Colab.
 # Malaria e iris con Python: aprendizaje automático y redes convolucionales
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/malaria-cnn-iris-ml/blob/main/notebooks/Actividad3_Grupal_IA_con_Python.ipynb)
