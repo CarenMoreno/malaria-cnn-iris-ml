@@ -9,7 +9,7 @@
 Dos problemas de clasificación resueltos en un mismo cuaderno de Google Colab:
 
 1. **Flores de iris** con tres algoritmos clásicos (SVM, Random Forest y Naive Bayes) y una comparación honesta de cuál conviene.
-2. **Malaria en imágenes de microscopio**: una red neuronal convolucional (CNN) que distingue células sanguíneas infectadas por el parásito de células sanas, con un 95,4 % de accuracy en test.
+2. **Malaria en imágenes de microscopio**: una red neuronal convolucional (CNN) que distingue células sanguíneas infectadas por el parásito de células sanas, con un 95,4 % de *accuracy* en test.
 
 El trabajo nació como actividad grupal del máster en Bioinformática de la UNIR (asignatura Programación en Python) y lo dejo aquí ordenado y documentado para poder reutilizarlo.
 
