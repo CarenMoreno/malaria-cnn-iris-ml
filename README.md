@@ -6,6 +6,19 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-yellow)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-green)
 
+<div align="center">
+
+# Malaria e iris con Python: aprendizaje automático y redes convolucionales
+
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://google.com)
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-yellow)
+![Licencia](https://img.shields.io/badge/licencia-MIT-green)
+
+</div>
+
+
 Dos problemas de clasificación resueltos en un mismo cuaderno de Google Colab:
 
 1. **Flores de iris** con tres algoritmos clásicos (SVM, Random Forest y Naive Bayes) y una comparación honesta de cuál conviene.
