@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn>=1.2
+opencv-python
+tensorflow>=2.15
+jupyter
