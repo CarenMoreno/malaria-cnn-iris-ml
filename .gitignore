@@ -1,0 +1,15 @@
+# Datos (no se suben las imágenes)
+Malaria/
+Parasitized/
+Uninfected/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
