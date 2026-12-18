@@ -50,9 +50,9 @@ El cuaderno se creó en Google Colab y se compartió con todas las integrantes d
 
 | Modelo | Accuracy | F1 macro | Errores en test | F1 macro (validación cruzada) |
 |---|---|---|---|---|
-| SVM | 0,933 | 0,933 | 3 | 0,960 ± 0,039 |
-| Naive Bayes | 0,911 | 0,911 | 4 | 0,947 ± 0,040 |
-| Random Forest | 0,889 | 0,888 | 5 | 0,946 ± 0,027 |
+| *SVM* | 0,933 | 0,933 | 3 | 0,960 ± 0,039 |
+| *Naive Bayes* | 0,911 | 0,911 | 4 | 0,947 ± 0,040 |
+| *Random Forest* | 0,889 | 0,888 | 5 | 0,946 ± 0,027 |
 
 No hay un ganador contundente. El SVM queda primero en las dos evaluaciones, pero por poco. Setosa se separa sin errores con los tres modelos y todos los fallos ocurren entre versicolor y virginica.
 
