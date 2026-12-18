@@ -89,8 +89,8 @@ Hay más falsos negativos que falsos positivos, y en un cribado de malaria es el
 ```
 malaria-cnn-iris-ml/
 ├── notebooks/
-│   └── Actividad3_Grupal_IA_con_Python. Moreno_Pastrana.ipynb   # cuaderno completo con salidas
-├── imagenes/                                    # figuras usadas en este README
+│   └── Actividad3_Grupal_IA_con_Python. Moreno_Pastrana.ipynb    # cuaderno completo con salidas
+├── imagenes/                                                     # figuras usadas en este README
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
