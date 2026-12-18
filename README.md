@@ -1,11 +1,3 @@
-# Malaria e iris con Python: aprendizaje automático y redes convolucionales
-
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github.com/CarenMoreno/malaria-cnn-iris-m/blob/main/notebooks/Actividad3_Grupal_IA_con_Python.ipynb)
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-yellow)
-![Licencia](https://img.shields.io/badge/licencia-MIT-green)
-
 <div align="center">
 
 # Malaria e iris con Python: aprendizaje automático y redes convolucionales
